@@ -10,7 +10,7 @@ Olivia graduated from Vanderbilt University with a B.S. in Earth & Environmental
 
 ## Technical Skills & Experience
 
-Olivia has experience with Fusion360 and Fused Filament Fabrication (FFF). She has gained laboratory and field skills through her work as a Groundwater Technician with the Idaho Department of Water Resources and stream restoration research with Environment Canterbury.
+Olivia has experience with Fusion360, Fused Filament Fabrication (FFF), and resin printing. She has gained laboratory and field skills through her work as a Groundwater Technician with the Idaho Department of Water Resources and stream restoration research with Environment Canterbury.
 
 ### Environmental Fieldwork:
 Water-quality sampling, groundwater well measurements, depth-to-water, pH, conductivity, dissolved oxygen, water chemistry, kick-net sampling of macroinvertebrates
